@@ -1,0 +1,15 @@
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\bin\Debug\net7.0\MERCADITOUTM.exe
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\bin\Debug\net7.0\MERCADITOUTM.deps.json
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\bin\Debug\net7.0\MERCADITOUTM.runtimeconfig.json
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\bin\Debug\net7.0\MERCADITOUTM.dll
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\bin\Debug\net7.0\MERCADITOUTM.pdb
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.csproj.AssemblyReference.cache
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.AssemblyInfoInputs.cache
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.AssemblyInfo.cs
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.csproj.CoreCompileInputs.cache
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.dll
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\refint\MERCADITOUTM.dll
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.pdb
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\MERCADITOUTM.genruntimeconfig.cache
+C:\Users\AL3XI\OneDrive - Universidad Tecnológica Metropolitana\Documentos\Visual\MercaditoUTM\MERCADITOUTM\obj\Debug\net7.0\ref\MERCADITOUTM.dll
